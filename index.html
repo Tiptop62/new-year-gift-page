@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b3d2e" />
+    <title>С Новым годом!</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Снегопад -->
+    <div class="snow" id="snow"></div>
+
+    <!-- Гирлянда -->
+    <div class="garland" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <section class="hero">
+      <h1>С Наступающим Новым годом, кис!</h1>
+      <p class="subtitle">Наша маленькая история в одном месте</p>
+      <div class="hero-photo">
+        <img src="img/img1.jpg" alt="Наше фото" />
+      </div>
+      <div class="countdown" id="countdown">
+        <div><span id="days">00</span><small>дней</small></div>
+        <div><span id="hours">00</span><small>часов</small></div>
+        <div><span id="minutes">00</span><small>минут</small></div>
+        <div><span id="seconds">00</span><small>секунд</small></div>
+      </div>
+      <p class="countdown-label">до Нового года осталось</p>
+    </section>
+
+    <section class="moments">
+      <h2>Наши моменты в 2026</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="img/img3.jpg" alt="Свадьба Маши" />
+          <p>Свадьба Маши</p>
+        </div>
+	<div class="card">
+          <img src="img/img2.jpg" alt="Ночевка в недосе" />
+          <p>Ночевка в недосе</p>
+        </div>
+        <div class="card">
+          <img src="img/img4.jpg" alt="Выпускной" />
+          <p>Выпускной</p>
+        </div>
+
+	<div class="card">
+          <img src="img/img6.png" alt="Фото на паспорт" />
+          <p>СФото на паспорт</p>
+        </div>
+	<div class="card">
+          <img src="img/img7.jpg" alt="Твой день рождения" />
+          <p>Твой день рождения</p>
+        </div>
+        <div class="card">
+          <img src="img/img8.png" alt="Фотосессия" />
+          <p>Фотосессия</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reasons">
+      <h2>Почему ты особенный</h2>
+      <div class="reasons-grid">
+        <div class="reason">✨ Твоя улыбка</div>
+        <div class="reason">❤️ Твоя забота</div>
+        <div class="reason">🌙 Наши вечера</div>
+        <div class="reason">🎄 Наши планы</div>
+      </div>
+    </section>
+
+    <section class="secret-trigger">
+      <p>Нажми на ёлку, чтобы открыть секрет</p>
+      <img src="img/tree.png" id="open-secret" alt="Ёлка" />
+    </section>
+
+    <section id="secret-block" class="secret hidden">
+      <h3>Обязательно прочитай!</h3>
+      <p>Я хочу, чтобы в 2027 год мы забрали всю нашу любовь и воспоминания из 2026. 
+	Да, сейчас не легкое время, но мы идём рука об руку и со  всеми трудностями обязательно справимся! 
+	Просто будь рядом со мной - и тогда деньги, тачки, яхты - все приколюхи гарантированно появятся</p>
+      <img src="img/img5.jpg" alt="Секрет" class="secret-photo" />
+    </section>
+
+    <section class="plans">
+      <h2>Планы на новый год</h2>
+      <div class="cards">
+        <div class="card plan">Съездить в другой город</div>
+        <div class="card plan">Посмотреть Сумерки</div>
+        <div class="card plan">Приготовить вместе пиццу</div>
+      </div>
+    </section>
+
+    <section class="final">
+      <h2>Спасибо, что ты рядом</h2>
+      <p>Этот год был особенным, потому что в нём был ты.</p>
+      <button id="confetti-btn">Нажми для конфетти 🎉</button>
+    </section>
+
+    <footer class="footer">
+      <p>С любовью, от Саши</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
